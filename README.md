@@ -28,9 +28,9 @@ Trick, monitor, and understand attacker behavior—great for local deception or 
 honeypot-cli/
 ├── main.py
 ├── core/
-│   ├── commands.py  ← fake command logic
+│   ├── commands.py  
 │   ├── logger.py
-│   └── alert.py     ← optional
+│   └── alert.py     
 ├── logs/
 │   └── session_01.json
 ├── README.md
