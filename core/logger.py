@@ -2,19 +2,19 @@ import json
 import os
 from datetime import datetime
 
-LOG_PATH = "logs/session_01.json"
+class Logger:
+    def __init__(self):
+        timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+        self.log_path = f"logs/session_{timestamp}.json"
+        self.events = []
 
-def log_event(data):
-    if not os.path.exists("logs"):
-        os.mkdir("logs")
+        if not os.path.exists("logs"):
+            os.mkdir("logs")
 
-    if os.path.exists(LOG_PATH):
-        with open(LOG_PATH, "r") as f:
-            existing = json.load(f)
-    else:
-        existing = []
+    def log_event(self, data):
+        self.events.append(data)
+        with open(self.log_path, "w") as f:
+            json.dump(self.events, f, indent=2)
 
-    existing.append(data)
-
-    with open(LOG_PATH, "w") as f:
-        json.dump(existing, f, indent=2)
+    def get_log_path(self):
+        return self.log_path
