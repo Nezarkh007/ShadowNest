@@ -1,26 +1,61 @@
+
 # Dynamic Micro-Honeypot CLI
 
 *A fake Linux terminal that logs intruders who try to interact with it.*
 
+---
+
 ## What It Does
 
-This project creates a fake command-line interface (CLI) in Python that mimics a real Linux terminal. It is designed to fool attackers or curious users into thinking they have shell access, while secretly logging all their actions (commands, typing, timestamps). It can also optionally trigger alerts for specific commands and show fake files or command outputs to enhance realism.
+This project creates a fake command-line interface (CLI) in Python that mimics a real Linux terminal. It fools attackers or curious users into thinking they have shell access, while secretly logging all their actions (commands, typing, timestamps). It can also trigger alerts for specific commands and show fake files or outputs to enhance realism.
+
+---
 
 ## Goal
 
-Trick, monitor, and understand attacker behavior—great for local deception or training in red/blue team scenarios.
+Trick, monitor, and understand attacker behavior — ideal for local deception or red/blue team training.
+
+---
 
 ## How to Run
 
-1.  Clone this repository.
-2.  Install the required dependencies:
+1. **Clone this repository:**
+
+    ```bash
+    git clone https://github.com/Nezarkh007/ShadowNest.git
+    cd ShadowNest
+    ```
+
+2. **Install dependencies:**
+
     ```bash
     pip install -r requirements.txt
     ```
-3.  Run the main script:
+
+3. **Configure Email Alerts (Important!):**
+
+    Before running the honeypot, open the file `core/alert.py` and update the following variables near the top:
+
+    ```python
+    # === CONFIG ===
+    EMAIL_SENDER = "your_email@gmail.com"              # Your Gmail address used to send alerts
+    EMAIL_PASSWORD = "your_app_password_here"          # Your Gmail App Password (not your normal password)
+    EMAIL_RECEIVER = "receiver_email@example.com"      # Email address where alerts will be sent
+    ```
+
+    > ⚠️ **Note:** You **must** enable Two-Factor Authentication (2FA) on your Gmail account and create an [App Password](https://support.google.com/accounts/answer/185833) to use here.  
+    > Do **not** use your normal Gmail password.
+
+4. **Run the honeypot:**
+
     ```bash
     python main.py
     ```
+
+---
+
+## Project Structure
+
 
 ## Project Structure
 
