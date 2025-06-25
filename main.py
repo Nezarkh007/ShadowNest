@@ -1,3 +1,5 @@
+from core.commands import handle_command
+
 def main():
     print("Welcome to SecureShell v1.0")
     print("Type 'exit' or 'quit' to leave.\n")
@@ -9,8 +11,8 @@ def main():
             print("Session terminated.")
             break
 
-       
-        print(f"Command received: {cmd}")
+        response, current_dir = handle_command(cmd, current_dir)
+        print(response)
 
 if __name__ == "__main__":
     main()
