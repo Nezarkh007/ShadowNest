@@ -1,5 +1,5 @@
 
-# Dynamic Micro-Honeypot CLI
+# ShadowNest
 
 *A fake Linux terminal that logs intruders who try to interact with it.*
 
@@ -56,9 +56,6 @@ Trick, monitor, and understand attacker behavior — ideal for local deception o
 
 ## Project Structure
 
-
-## Project Structure
-
 ```
 honeypot-cli/
 ├── main.py
@@ -71,5 +68,25 @@ honeypot-cli/
 ├── README.md
 └── requirements.txt
 ```
+## License
+
+This project, **ShadowNest**, is protected under a strict proprietary license. Usage is **limited to personal use or academic use by cybersecurity students for educational purposes only**.
+
+**Commercial, governmental, or any profit-generating use is strictly prohibited without explicit prior written permission from the author.**
+
+For full license details, please see the [`LICENSE`](./LICENSE) file.
+
+---
+
+## Contact for Licensing
+
+If you wish to use this software outside the permitted scope, you must contact the author to request a license agreement:
+
+**Nezar Khorri**  
+Email: nezar.khourri@gmail.com
+
+---
+
+**By using this software, you agree to comply with all license terms. Unauthorized use may result in legal action.**
 
 
