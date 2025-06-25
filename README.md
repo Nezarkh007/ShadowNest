@@ -74,7 +74,7 @@ This project, **ShadowNest**, is protected under a strict proprietary license. U
 
 **Commercial, governmental, or any profit-generating use is strictly prohibited without explicit prior written permission from the author.**
 
-For full license details, please see the [`LICENSE`](./LICENSE) file.
+For full license details, please see the [`LICENSE`](./LICENSE.txt) file.
 
 ---
 
