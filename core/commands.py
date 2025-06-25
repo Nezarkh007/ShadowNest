@@ -2,6 +2,7 @@ from datetime import datetime
 from core.logger import log_event
 import time
 from colorama import Fore, Style
+from core.alert import trigger_alert
 
 # Simulated fake filesystem
 fake_fs = {
@@ -20,6 +21,12 @@ fake_files = {
     "/etc/hostname": "secure-machine",
     "/etc/ssh/sshd_config": "# SSH daemon config\nPermitRootLogin no\nPasswordAuthentication yes"
 }
+
+suspicious_keywords = ["shadow", "sudo", "passwd", "admin", "root"]
+for word in suspicious_keywords:
+    if word in cmd.lower():
+        trigger_alert("suspicious_command", cmd, current_dir)
+        break
 
 def handle_command(cmd, current_dir):
     tokens = cmd.strip().split()
