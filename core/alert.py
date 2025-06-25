@@ -12,7 +12,7 @@ EMAIL_PASSWORD = "1234567890ABCD!@2a"           # 👈 App password (not Gmail p
 EMAIL_RECEIVER = "nezar.khourri@gmail.com"
 LOG_FILE = "logs/session_01.json"
 
-def trigger_alert(alert_type, cmd, cwd):
+def trigger_alert(alert_type, cmd, cwd, log_path):
     now = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     
     subject = f"[ALERT] Suspicious Command Detected: {cmd}"
