@@ -7,9 +7,9 @@ from email.mime.application import MIMEApplication
 from datetime import datetime
 
 # === CONFIG ===
-EMAIL_SENDER = "hackira22@gmail.com"              # 👈 Your sending Gmail
-EMAIL_PASSWORD = "1234567890ABCD!@2a"           # 👈 App password (not Gmail password)
-EMAIL_RECEIVER = "nezar.khourri@gmail.com"
+EMAIL_SENDER = "your_email@gmail.com"              # 👈 Your sending Gmail
+EMAIL_PASSWORD = "your_app_password_here"           # 👈 App password (not Gmail password)
+EMAIL_RECEIVER = "your_other_email@gmail.com"
 LOG_FILE = "logs/session_01.json"
 
 def trigger_alert(alert_type, cmd, cwd, log_path):
