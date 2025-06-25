@@ -4,11 +4,11 @@ All Rights Reserved.
 
 ---
 
-**DYNAMIC MICRO-HONEYPOT CLI LICENSE AGREEMENT**
+SHADOWNEST LICENSE AGREEMENT
 
-This License Agreement ("Agreement") governs the use of the software known as "Dynamic Micro-Honeypot CLI" ("Software"), developed and owned exclusively by Nezar Khorri ("Licensor").
+This License Agreement ("Agreement") governs the use of the software known as "ShadowNest" ("Software"), developed and exclusively owned by Nezar Khorri ("Licensor").
 
-**1. Grant of License**
+1. Grant of License
 
 Subject to the terms and conditions of this Agreement, Licensor hereby grants to the Licensee a limited, non-exclusive, non-transferable, revocable license to use the Software solely for:
 
@@ -17,7 +17,7 @@ Subject to the terms and conditions of this Agreement, Licensor hereby grants to
 
 No other rights or licenses are granted, whether by implication, estoppel, or otherwise.
 
-**2. Restrictions**
+2. Restrictions
 
 Licensee shall NOT, under any circumstances:
 
@@ -27,35 +27,35 @@ Licensee shall NOT, under any circumstances:
 - Share, publish, or redistribute the Software or any derivative works without prior written consent from Licensor.
 - Remove, alter, or obscure any proprietary notices or labels on the Software.
 
-**3. Ownership**
+3. Ownership
 
 The Software, including all copyrights, patents, trade secrets, trademarks, and other intellectual property rights, is and shall remain the exclusive property of Licensor.
 
-**4. Compliance**
+4. Compliance
 
 Licensee agrees to comply with all applicable laws, rules, and regulations relating to use of the Software.
 
-**5. Termination**
+5. Termination
 
 This Agreement and license granted herein shall terminate automatically without notice from Licensor if Licensee breaches any term of this Agreement. Upon termination, Licensee shall immediately cease all use of the Software and destroy all copies.
 
-**6. Disclaimer of Warranty**
+6. Disclaimer of Warranty
 
 The Software is provided "AS IS," without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.
 
-**7. Limitation of Liability**
+7. Limitation of Liability
 
 Licensor shall not be liable for any damages arising out of or related to the use or inability to use the Software, even if advised of the possibility of such damages.
 
-**8. Indemnification**
+8. Indemnification
 
 Licensee agrees to indemnify and hold harmless Licensor from any claims, losses, damages, liabilities, costs, and expenses arising out of Licensee's use of the Software in violation of this Agreement.
 
-**9. Governing Law and Jurisdiction**
+9. Governing Law and Jurisdiction
 
-This Agreement shall be governed by and construed in accordance with the laws of [Your Country/State]. Licensee agrees that any dispute arising under this Agreement shall be subject to the exclusive jurisdiction of the courts located in [Your City, Your Country/State].
+This Agreement shall be governed by and construed in accordance with the laws of Morocco. Licensee agrees that any dispute arising under this Agreement shall be subject to the exclusive jurisdiction of the courts located in Morocco.
 
-**10. License Inquiries**
+10. License Inquiries
 
 Any use of the Software beyond the scope of this Agreement requires express prior written authorization from Licensor. For licensing inquiries, contact:
 
