@@ -1,8 +1,7 @@
 from datetime import datetime
-from core.logger import log_event
+from core.alert import trigger_alert
 import time
 from colorama import Fore, Style
-from core.alert import trigger_alert
 
 # Simulated fake filesystem
 fake_fs = {
@@ -22,13 +21,10 @@ fake_files = {
     "/etc/ssh/sshd_config": "# SSH daemon config\nPermitRootLogin no\nPasswordAuthentication yes"
 }
 
+# Suspicious keywords that trigger alerts
 suspicious_keywords = ["shadow", "sudo", "passwd", "admin", "root"]
-for word in suspicious_keywords:
-    if word in cmd.lower():
-        trigger_alert("suspicious_command", cmd, current_dir)
-        break
 
-def handle_command(cmd, current_dir):
+def handle_command(cmd, current_dir, logger):
     tokens = cmd.strip().split()
 
     if not tokens:
@@ -37,30 +33,85 @@ def handle_command(cmd, current_dir):
     command = tokens[0]
     args = tokens[1:]
 
+    # Check for suspicious command content
+    for word in suspicious_keywords:
+        if word in cmd.lower():
+            trigger_alert("suspicious_command", cmd, current_dir, logger.get_log_path())
+            break
+
     # --- ls ---
     if command == "ls":
         contents = fake_fs.get(current_dir, [])
+        logger.log_event({
+            "timestamp": str(datetime.now()),
+            "type": "command",
+            "cmd": cmd,
+            "cwd": current_dir,
+            "response": " ".join(contents)
+        })
         return "  ".join(contents), current_dir
 
     # --- cd ---
     elif command == "cd":
         if not args:
-            return "cd: missing operand", current_dir
+            response = "cd: missing operand"
+            logger.log_event({
+                "timestamp": str(datetime.now()),
+                "type": "command",
+                "cmd": cmd,
+                "cwd": current_dir,
+                "response": response
+            })
+            return response, current_dir
+
         target = args[0]
         new_dir = target if target.startswith("/") else current_dir.rstrip("/") + "/" + target
         if new_dir in fake_fs:
+            logger.log_event({
+                "timestamp": str(datetime.now()),
+                "type": "command",
+                "cmd": cmd,
+                "cwd": current_dir,
+                "response": f"Changed directory to {new_dir}"
+            })
             return "", new_dir
-        return f"cd: no such file or directory: {target}", current_dir
+        else:
+            response = f"cd: no such file or directory: {target}"
+            logger.log_event({
+                "timestamp": str(datetime.now()),
+                "type": "command",
+                "cmd": cmd,
+                "cwd": current_dir,
+                "response": response
+            })
+            return response, current_dir
 
     # --- cat ---
     elif command == "cat":
         if not args:
-            return "cat: missing file operand", current_dir
+            response = "cat: missing file operand"
+            logger.log_event({
+                "timestamp": str(datetime.now()),
+                "type": "command",
+                "cmd": cmd,
+                "cwd": current_dir,
+                "response": response
+            })
+            return response, current_dir
+
         filepath = args[0]
         if not filepath.startswith("/"):
             filepath = current_dir.rstrip("/") + "/" + filepath
         content = fake_files.get(filepath)
-        return content if content else f"cat: {filepath}: No such file", current_dir
+        response = content if content else f"cat: {filepath}: No such file"
+        logger.log_event({
+            "timestamp": str(datetime.now()),
+            "type": "command",
+            "cmd": cmd,
+            "cwd": current_dir,
+            "response": response
+        })
+        return response, current_dir
 
     # --- ./recon_tool.sh ---
     elif command in ["./recon_tool.sh", "recon", "run setup"]:
@@ -70,7 +121,7 @@ def handle_command(cmd, current_dir):
         host = input("Enter your hostname: ")
         os_name = input("Operating system (Linux/Windows/Mac)?: ")
 
-        log_event({
+        logger.log_event({
             "timestamp": str(datetime.now()),
             "type": "recon_tool_access",
             "cwd": current_dir,
@@ -100,7 +151,7 @@ def handle_command(cmd, current_dir):
         else:
             new_pass = "unchanged"
 
-        log_event({
+        logger.log_event({
             "timestamp": str(datetime.now()),
             "type": "admin_panel_access",
             "cwd": current_dir,
@@ -111,6 +162,14 @@ def handle_command(cmd, current_dir):
 
         return Fore.GREEN + "\nChanges applied successfully. Logging out of admin panel...\n" + Style.RESET_ALL, current_dir
 
-    # --- unknown command ---
+    # --- Unknown command fallback ---
     else:
-        return f"{command}: command not found", current_dir
+        response = f"{command}: command not found"
+        logger.log_event({
+            "timestamp": str(datetime.now()),
+            "type": "unknown_command",
+            "cmd": cmd,
+            "cwd": current_dir,
+            "response": response
+        })
+        return response, current_dir
