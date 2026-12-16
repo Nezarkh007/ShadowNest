@@ -1,67 +1,566 @@
-Copyright (c) 2025 Nezar Khorri
+                         SHADOWNEST
+              PROPRIETARY SOURCE-AVAILABLE LICENSE
+                  Version 2.0, December 2026
 
-All Rights Reserved.
+          Copyright (c) 2025-2026 Nezar Khorri
+                     All Rights Reserved.
 
----
+     TERMS AND CONDITIONS FOR USE, MODIFICATION AND DISTRIBUTION
 
-SHADOWNEST LICENSE AGREEMENT
 
-This License Agreement ("Agreement") governs the use of the software known as "ShadowNest" ("Software"), developed and exclusively owned by Nezar Khorri ("Licensor").
+1. DEFINITIONS
 
-1. Grant of License
+   "Software" means the work of authorship known as "ShadowNest",
+   including its source code, executable files, documentation,
+   simulated terminal environments, command simulation logic,
+   logging mechanisms, alert systems, configurations, scripts,
+   graphical assets, updates, and associated materials published
+   at:
 
-Subject to the terms and conditions of this Agreement, Licensor hereby grants to the Licensee a limited, non-exclusive, non-transferable, revocable license to use the Software solely for:
+   https://github.com/Nezarkh007/ShadowNest
 
-- Personal use; or
-- Academic use by students currently enrolled in cybersecurity or related educational programs for educational and research purposes only.
+   "Licensor" means Nezar Khorri, the original creator and
+   copyright holder of the Software.
 
-No other rights or licenses are granted, whether by implication, estoppel, or otherwise.
+   "Licensee" means any individual, organization, or entity
+   accessing, downloading, modifying, or using the Software.
 
-2. Restrictions
+   "Non-Commercial Use" means strictly personal, private,
+   educational, or independent research use that does not
+   directly or indirectly generate commercial benefit.
 
-Licensee shall NOT, under any circumstances:
+   "Commercial Use" means any use intended to generate revenue,
+   profit, business value, professional advantage, or other
+   commercial benefit, directly or indirectly.
 
-- Use, distribute, sublicense, lease, rent, sell, or otherwise exploit the Software for commercial purposes, including but not limited to any profit-making, governmental, or organizational activities.
-- Use the Software in any production, operational, or live environment outside of educational or personal experimentation.
-- Modify, reverse engineer, decompile, disassemble, or create derivative works based on the Software, except as permitted by applicable law for interoperability purposes.
-- Share, publish, or redistribute the Software or any derivative works without prior written consent from Licensor.
-- Remove, alter, or obscure any proprietary notices or labels on the Software.
+   "Redistribution" means making the Software, its source code,
+   executable files, substantial portions, or Derivative Works
+   available to third parties, whether publicly or privately,
+   for payment or free of charge.
 
-3. Ownership
+   "Derivative Work" means any work incorporating, adapting,
+   translating, modifying, or reproducing copyright-protected
+   portions of the Software.
 
-The Software, including all copyrights, patents, trade secrets, trademarks, and other intellectual property rights, is and shall remain the exclusive property of Licensor.
 
-4. Compliance
+2. OWNERSHIP AND INTELLECTUAL PROPERTY
 
-Licensee agrees to comply with all applicable laws, rules, and regulations relating to use of the Software.
+   ShadowNest is proprietary software protected by applicable
+   copyright and intellectual property laws.
 
-5. Termination
+   All intellectual property rights owned by the Licensor in
+   the Software remain the exclusive property of Nezar Khorri.
 
-This Agreement and license granted herein shall terminate automatically without notice from Licensor if Licensee breaches any term of this Agreement. Upon termination, Licensee shall immediately cease all use of the Software and destroy all copies.
+   These rights include, where legally applicable, rights in:
 
-6. Disclaimer of Warranty
+   (a) Original source code and software components.
 
-The Software is provided "AS IS," without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.
+   (b) Original software architecture and implementation.
 
-7. Limitation of Liability
+   (c) Terminal simulation and deception mechanisms.
 
-Licensor shall not be liable for any damages arising out of or related to the use or inability to use the Software, even if advised of the possibility of such damages.
+   (d) Logging, monitoring, and alerting implementations.
 
-8. Indemnification
+   (e) Documentation, graphical assets, and branding.
 
-Licensee agrees to indemnify and hold harmless Licensor from any claims, losses, damages, liabilities, costs, and expenses arising out of Licensee's use of the Software in violation of this Agreement.
+   (f) Updates and original modifications developed by
+       the Licensor.
 
-9. Governing Law and Jurisdiction
+   Public availability of the source code does not constitute
+   a transfer of ownership, dedication to the public domain,
+   or permission for unrestricted use.
 
-This Agreement shall be governed by and construed in accordance with the laws of Morocco. Licensee agrees that any dispute arising under this Agreement shall be subject to the exclusive jurisdiction of the courts located in Morocco.
+   ShadowNest is source-available, not open-source.
 
-10. License Inquiries
+   All rights not expressly granted under this License or
+   applicable law are reserved by the Licensor.
 
-Any use of the Software beyond the scope of this Agreement requires express prior written authorization from Licensor. For licensing inquiries, contact:
 
-Nezar Khorri  
-Email: nezar.khourri@gmail.com
+3. LIMITED LICENSE GRANT
 
----
+   Subject to compliance with this License, the Licensor grants
+   the Licensee a limited, non-exclusive, non-transferable,
+   non-sublicensable, royalty-free license to:
 
-By using this Software, Licensee acknowledges that they have read, understood, and agreed to be bound by the terms of this Agreement.
+   (a) Access, view, and inspect the publicly available source
+       code of the Software.
+
+   (b) Download, install, and execute the Software exclusively
+       for personal and Non-Commercial Use.
+
+   (c) Use the Software for private educational purposes
+       and independent cybersecurity research.
+
+   (d) Evaluate the Software within authorized, controlled,
+       non-commercial cybersecurity laboratories.
+
+   (e) Create copies reasonably necessary for permitted
+       private use.
+
+   (f) Modify the Software exclusively for private,
+       Non-Commercial Use, provided that such modifications
+       are not redistributed.
+
+   No ownership, commercial exploitation, redistribution,
+   or sublicensing rights are transferred to the Licensee.
+
+
+4. COMMERCIAL USE PROHIBITION
+
+   Without prior written authorization from the Licensor,
+   the Licensee shall not:
+
+   (a) Use the Software for commercial, professional,
+       corporate, governmental, or organizational purposes.
+
+   (b) Sell, resell, rent, lease, sublicense, or monetize
+       the Software or any Derivative Work.
+
+   (c) Incorporate the Software into commercial cybersecurity
+       products, applications, platforms, or services.
+
+   (d) Offer the Software through paid subscriptions,
+       hosted services, software-as-a-service platforms,
+       or managed security services.
+
+   (e) Use the Software as part of paid penetration testing,
+       security auditing, threat intelligence, cybersecurity
+       consulting, or incident response services.
+
+   (f) Deploy the Software within commercial, governmental,
+       or enterprise infrastructure.
+
+   (g) Use the Software to provide commercial honeypot,
+       deception, monitoring, or threat detection services.
+
+   (h) Bundle the Software with any commercially offered
+       product or service.
+
+   (i) Use the Software to generate direct or indirect
+       financial or commercial benefit.
+
+   These restrictions apply regardless of whether the
+   Software has been modified, renamed, rebranded,
+   compiled, or integrated into another system.
+
+
+5. REDISTRIBUTION PROHIBITION
+
+   Both commercial and non-commercial redistribution are
+   strictly prohibited without prior written authorization
+   from the Licensor, except where expressly permitted by
+   applicable law or binding platform terms.
+
+   The Licensee shall not:
+
+   (a) Independently publish, upload, mirror, or redistribute
+       the Software on another repository, website, platform,
+       or distribution service.
+
+   (b) Distribute modified or unmodified copies of the
+       Software to third parties.
+
+   (c) Publish or distribute Derivative Works containing
+       copyright-protected portions of the Software.
+
+   (d) Distribute compiled executables, packaged versions,
+       installers, containers, or binaries derived from
+       the Software.
+
+   (e) Incorporate copyright-protected portions of the
+       Software into other distributed projects.
+
+   (f) Redistribute the Software under another license.
+
+   (g) Reproduce copyright-protected portions of the Software
+       for unauthorized publication or distribution.
+
+   (h) Include the Software in publicly distributed
+       cybersecurity toolkits or software collections.
+
+   Sharing a hyperlink to the Licensor's official repository
+   is permitted.
+
+   Platform-native viewing and forking expressly authorized
+   by applicable platform terms remain subject to those
+   terms. Such functionality does not grant additional
+   commercial or independent redistribution rights.
+
+
+6. SOURCE CODE AND DERIVATIVE WORK PROTECTION
+
+   Without prior written authorization, the Licensee shall not:
+
+   (a) Extract, reproduce, or reuse copyright-protected
+       source code outside the scope of permitted private use.
+
+   (b) Incorporate protected ShadowNest components into
+       another distributed software product.
+
+   (c) Create and distribute unauthorized clones that
+       reproduce copyright-protected portions of ShadowNest.
+
+   (d) Translate or port protected portions of the Software
+       into another programming language for unauthorized
+       distribution or commercial exploitation.
+
+   (e) Use protected portions of the Software to develop
+       unauthorized commercial products or services.
+
+   (f) Modify the Software for the purpose of concealing
+       its origin or facilitating unauthorized distribution.
+
+   (g) Rename, rebrand, or disguise the Software to
+       misrepresent its ownership.
+
+   Private modifications permitted under Section 3 do not
+   grant ownership of the Licensor's underlying intellectual
+   property.
+
+   Nothing in this section restricts independently developed
+   implementations that do not infringe the Licensor's rights,
+   or activities expressly permitted by applicable law.
+
+
+7. BRANDING, ATTRIBUTION AND COPYRIGHT PROTECTION
+
+   The Licensee must preserve all original copyright notices,
+   attribution statements, and license information in all
+   permitted copies of the Software.
+
+   The Licensee shall not:
+
+   (a) Remove, alter, conceal, or falsify copyright notices.
+
+   (b) Claim authorship or ownership of the Licensor's
+       original work.
+
+   (c) Misrepresent the origin of the Software.
+
+   (d) Replace the Licensor's identity for the purpose
+       of misrepresenting ownership.
+
+   (e) Use the ShadowNest name, logo, or original graphical
+       assets to market unauthorized copies.
+
+   (f) Use the Licensor's name, identity, or branding to imply
+       sponsorship, endorsement, or affiliation without
+       prior written authorization.
+
+
+8. EXCLUSIVE COMMERCIAL RIGHTS
+
+   The Licensor retains the exclusive right to commercially
+   license, sell, distribute, sublicense, and otherwise
+   exploit the intellectual property rights owned by the
+   Licensor in ShadowNest.
+
+   No Licensee is authorized to act as a reseller,
+   distributor, commercial representative, or licensing
+   agent without a separate written agreement.
+
+   The Licensor reserves the right to:
+
+   (a) Offer commercial licenses.
+
+   (b) Develop premium or enterprise editions.
+
+   (c) Offer paid features, integrations, and services.
+
+   (d) Establish commercial partnerships.
+
+   (e) Negotiate individual licensing agreements.
+
+   (f) Determine pricing and commercial licensing conditions.
+
+   No commercial rights shall be inferred from public
+   availability, silence, or previous communications.
+
+
+9. COMMERCIAL LICENSING AND SPECIAL PERMISSIONS
+
+   Any individual or organization seeking commercial use,
+   redistribution, resale, sublicensing, enterprise
+   deployment, or other additional permissions must obtain
+   a separate written agreement from the Licensor.
+
+   Commercial licensing inquiries:
+
+       Licensor: Nezar Khorri
+       Email:    nezar.khourri@gmail.com
+       GitHub:   https://github.com/Nezarkh007
+       Project:  https://github.com/Nezarkh007/ShadowNest
+
+   The Licensor reserves the right to grant, refuse, negotiate,
+   or impose conditions on additional licensing permissions.
+
+
+10. THIRD-PARTY COMPONENTS
+
+   Third-party libraries, dependencies, frameworks, and other
+   materials included in or used by the Software remain
+   subject to their respective licenses.
+
+   Nothing in this License restricts rights independently
+   granted under applicable third-party licenses.
+
+   This License applies only to materials for which the
+   Licensor has the legal authority to impose these terms.
+
+
+11. AUTHORIZED CYBERSECURITY USE
+
+   ShadowNest is intended for lawful cybersecurity education,
+   controlled honeypot experimentation, defensive security
+   research, and authorized deception testing.
+
+   The Licensee shall only deploy or operate the Software
+   within environments where they have the necessary legal
+   authority and permissions.
+
+   The Licensor does not authorize the use of the Software for:
+
+   (a) Unauthorized access to computer systems or networks.
+
+   (b) Unlawful surveillance or interception.
+
+   (c) Unauthorized collection of confidential information.
+
+   (d) Credential theft or unlawful impersonation.
+
+   (e) Unauthorized monitoring of third-party systems.
+
+   (f) Unlawful disruption of systems or services.
+
+   (g) Any other illegal or malicious activity.
+
+   The Licensee is solely responsible for ensuring that
+   their activities comply with applicable laws and
+   regulations.
+
+
+12. PRIVACY, MONITORING AND DATA COLLECTION
+
+   ShadowNest may record terminal interactions, entered
+   commands, timestamps, security events, and other
+   information associated with its operation.
+
+   The Licensee is solely responsible for:
+
+   (a) Establishing a lawful basis for data collection.
+
+   (b) Obtaining necessary permissions and providing legally
+       required notices.
+
+   (c) Complying with applicable privacy, monitoring,
+       cybersecurity, and data protection laws.
+
+   (d) Protecting collected logs and sensitive information.
+
+   (e) Establishing appropriate data retention policies.
+
+   (f) Preventing unauthorized disclosure of collected data.
+
+   (g) Securing email credentials and alert configurations.
+
+   (h) Responding appropriately to security incidents
+       involving collected information.
+
+   This License does not grant permission to collect,
+   process, retain, or disclose personal information
+   unlawfully.
+
+   The Licensor assumes no responsibility for the Licensee's
+   independent data collection or monitoring activities,
+   to the extent permitted by applicable law.
+
+
+13. DEPLOYMENT RESTRICTIONS
+
+   Unless separately authorized in writing, the Software
+   is intended for controlled, non-commercial environments.
+
+   The Licensee shall not deploy the Software in commercial
+   production systems, enterprise infrastructure, or
+   governmental environments.
+
+   ShadowNest is an experimental cybersecurity tool and
+   must not be relied upon as the sole security mechanism
+   protecting critical systems or sensitive infrastructure.
+
+
+14. DISCLAIMER OF WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE",
+   WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+   SECURITY, ACCURACY, AVAILABILITY, AND NON-INFRINGEMENT.
+
+   THE LICENSOR DOES NOT GUARANTEE THAT SHADOWNEST WILL:
+
+   (A) DETECT OR IDENTIFY ALL ATTACKERS.
+
+   (B) PREVENT UNAUTHORIZED ACCESS.
+
+   (C) ACCURATELY SIMULATE EVERY TERMINAL ENVIRONMENT.
+
+   (D) RECORD ALL SECURITY EVENTS.
+
+   (E) SUCCESSFULLY DELIVER EVERY SECURITY ALERT.
+
+   (F) REMAIN FREE FROM ERRORS OR VULNERABILITIES.
+
+   THE SOFTWARE IS NOT A GUARANTEE OF COMPLETE SECURITY.
+
+
+15. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW,
+   THE LICENSOR SHALL NOT BE LIABLE FOR ANY DIRECT,
+   INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
+   OR EXEMPLARY DAMAGES ARISING FROM THE USE, MISUSE,
+   DISTRIBUTION, OR INABILITY TO USE THE SOFTWARE.
+
+   THIS INCLUDES, WITHOUT LIMITATION:
+
+   (A) LOSS OF DATA OR CONFIDENTIAL INFORMATION.
+
+   (B) SECURITY BREACHES OR UNAUTHORIZED ACCESS.
+
+   (C) SYSTEM FAILURE OR NETWORK DISRUPTION.
+
+   (D) FINANCIAL LOSS OR BUSINESS INTERRUPTION.
+
+   (E) PRIVACY VIOLATIONS ARISING FROM LICENSEE ACTIVITIES.
+
+   (F) LOSS OF PROFITS OR REPUTATIONAL DAMAGE.
+
+   (G) FAILURE TO DETECT OR RECORD SECURITY INCIDENTS.
+
+   THE LICENSEE ASSUMES ALL RISKS ASSOCIATED WITH THE
+   USE AND DEPLOYMENT OF THE SOFTWARE.
+
+
+16. INDEMNIFICATION
+
+   To the extent permitted by applicable law, the Licensee
+   agrees to indemnify and hold harmless the Licensor from
+   third-party claims, losses, damages, liabilities, costs,
+   and reasonable expenses arising from:
+
+   (a) The Licensee's unlawful use of the Software.
+
+   (b) The Licensee's material violation of this License.
+
+   (c) Unauthorized monitoring or data collection conducted
+       by the Licensee.
+
+   (d) Unauthorized redistribution or commercial exploitation.
+
+   This provision does not exclude liability that cannot
+   lawfully be excluded.
+
+
+17. TERMINATION
+
+   Any material violation of this License automatically
+   terminates the rights granted to the Licensee.
+
+   Upon termination, the Licensee must:
+
+   (a) Immediately cease all use of the Software under
+       this License.
+
+   (b) Delete or destroy all copies and Derivative Works
+       held under this License, except where retention
+       is required by applicable law.
+
+   (c) Cease any unauthorized publication, redistribution,
+       resale, or commercial exploitation.
+
+   Termination does not prevent the Licensor from pursuing
+   remedies available under applicable law.
+
+   Provisions concerning ownership, copyright protection,
+   warranty disclaimers, liability, indemnification, and
+   enforcement shall survive termination.
+
+
+18. ENFORCEMENT AND LEGAL REMEDIES
+
+   The Licensor reserves the right to pursue available legal
+   remedies for unauthorized use, reproduction, modification,
+   redistribution, resale, or commercial exploitation of
+   the Software.
+
+   Such remedies may include, where legally applicable:
+
+   (a) Copyright infringement claims.
+
+   (b) Copyright takedown requests.
+
+   (c) Injunctive relief.
+
+   (d) Financial compensation and damages.
+
+   (e) Recovery of legally recoverable enforcement costs.
+
+   (f) Other remedies available under applicable law.
+
+
+19. GOVERNING LAW AND JURISDICTION
+
+   This License shall be governed by and interpreted in
+   accordance with the laws of the Kingdom of Morocco,
+   subject to applicable mandatory legal protections.
+
+   To the extent legally enforceable, disputes arising
+   under this License shall be subject to the jurisdiction
+   of the competent courts of Morocco.
+
+   Nothing in this section deprives the Licensee of
+   mandatory legal rights or protections that cannot
+   lawfully be waived.
+
+
+20. FUTURE VERSIONS
+
+   The Licensor reserves the right to modify the licensing
+   terms applicable to future releases of ShadowNest.
+
+   The Licensor may introduce separate commercial,
+   professional, or enterprise licensing agreements.
+
+   Publication of a new license version does not
+   retroactively alter rights validly granted under
+   previous versions.
+
+
+21. SEVERABILITY
+
+   If any provision of this License is determined to be
+   invalid or unenforceable, the remaining provisions
+   shall remain effective to the extent permitted by
+   applicable law.
+
+
+22. RESERVATION OF RIGHTS
+
+   All rights not expressly granted under this License
+   are reserved by Nezar Khorri.
+
+   Public access to ShadowNest does not constitute
+   permission to commercially exploit, sell, resell,
+   redistribute, sublicense, or claim ownership of
+   the Software.
+
+
+                 END OF TERMS AND CONDITIONS
+
+                         SHADOWNEST
+          Copyright (c) 2025-2026 Nezar Khorri
+                     All Rights Reserved.
+
+             Official Repository and Distribution:
+           https://github.com/Nezarkh007/ShadowNest
